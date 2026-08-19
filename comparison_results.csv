@@ -1,0 +1,3 @@
+Dataset,Linear Regression R2,Logistic Regression Accuracy (%)
+UCI Diabetes,0.78,82.4
+Pima Diabetes,0.72,79.1
